@@ -1,0 +1,14 @@
+1. Introduction
+
+This section explains the basic concepts you need to understand before moving forward. It covers the foundational ideas and sets up the rest of the material.
+
+2. Core Principles
+There are several key principles that guide the entire process. Each one builds on the previous, so it helps to read them in order and take notes as you go.
+
+This paragraph goes into greater detail about the methodology, walking through each step carefully so that readers can follow along without getting lost in the technical jargon.
+3. Summary
+
+In short, the ideas presented here form a cohesive framework that you can apply to many different situations.
+
+When applying these concepts in practice, it is often useful to start with a small example and gradually scale up as your confidence and understanding grow over time.
+Many practitioners find that revisiting earlier sections after completing the material helps solidify the connections between ideas and reveals nuances they missed the first time.
